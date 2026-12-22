@@ -51,9 +51,9 @@ flowchart LR
 
 ## ⚙️ The pipeline, in four Acts
 
-| The Act | What happens |
+| Act | What happens |
 |---|---|
-|  **01 · Capture**  | ADF runs full-load and incremental pipelines against six configured retail entities. SHIR bridges the local SQL Server source to Azure. |
+|  **01&nbsp;·&nbsp;Capture**  | ADF runs full-load and incremental pipelines against six configured retail entities. SHIR bridges the local SQL Server source to Azure. |
 | **02 · Land** | Source data is written as Parquet to ADLS Gen2 and organised by load type and `load_date`. |
 | **03 · Shape** | Fabric notebooks load Delta Bronze, standardise Silver, apply Customer/Product SCD Type 2 history, and publish Gold dimensions and facts. |
 | **04 · Serve** | A Direct Lake semantic model powers interactive Power BI analysis across sales, time, customers, products and territories. |
