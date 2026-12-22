@@ -27,3 +27,5 @@ derby.log
 data/
 
 .venv-bronze/
+
+docs/
