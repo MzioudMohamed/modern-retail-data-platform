@@ -51,7 +51,7 @@ flowchart LR
 
 ## ⚙️ The pipeline, in four acts
 
-| Act | What happens |
+| Task | What happens |
 |---|---|
 | **01 · Capture** | ADF runs full-load and incremental pipelines against six configured retail entities. SHIR bridges the local SQL Server source to Azure. |
 | **02 · Land** | Source data is written as Parquet to ADLS Gen2 and organised by load type and `load_date`. |
@@ -59,9 +59,11 @@ flowchart LR
 | **04 · Serve** | A Direct Lake semantic model powers interactive Power BI analysis across sales, time, customers, products and territories. |
 
 <p align="center">
-  <img src="images/adf_pipeline.png" alt="Azure Data Factory ingestion pipeline" width="48%">
-  &nbsp;
-  <img src="images/Fabric_pipeline.png" alt="Microsoft Fabric transformation pipeline" width="48%">
+  <img src="images/adf_pipeline.png" alt="Azure Data Factory ingestion pipeline" width="80%">
+</p>
+
+<p align="center">
+  <img src="images/Fabric_pipeline.png" alt="Microsoft Fabric transformation pipeline" width="80%">
 </p>
 
 ## 📈 The analytical layer
